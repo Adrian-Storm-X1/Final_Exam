@@ -1,17 +1,17 @@
-﻿//Question1();
-//Question2();
-//Question3();
-//Question4();
-//Question5();
-//Question6();
-//Question7();
-//Question8();
-//Question9();
-//Question10();
-//Question11();
-//Question12();
+﻿Question1();
+Question2();
+Question3();
+Question4();
+Question5();
+Question6();
+Question7();
+Question8();
+Question9();
+Question10();
+Question11();
+Question12();
 //Question13();
-Question14();
+//Question14();
 //Question15();
 
 
@@ -205,7 +205,13 @@ static void Question12()
 //     int[] num_array = {num1, num2, num3, num4, num5};
 // }
 
-static void Question14()
-{
-    
-}
+// static void Question14()
+// {
+//     Console.Write("Enter a word: ");
+//     string word = Console.ReadLine();
+//     int length = word.Length;
+//     string up = word.ToUpper;
+//     string first = word.ToUpper()[];
+//     Console.WriteLine($"Length: {length}");
+//     Console.WriteLine("Uppercase: {up}");
+// }
